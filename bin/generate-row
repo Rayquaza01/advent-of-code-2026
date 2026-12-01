@@ -44,4 +44,4 @@ printf -- "- **Part 2**: 🪙 %s 🕐 %s" "$p2_tokens" "$p2_exectime"
 echo
 echo
 
-printf "| %d  %s%s | %s | %s | %s | %s |\n" "$1" "$p1_star" "$p2_star" "$p1_tokens" "$p1_exectime" "$p2_tokens" "$p2_exectime"
+printf "| %d  %s%s | %s | %s | %s | %s |\n" "$1" "$p1_star" "$p2_star" "$p1_tokens" "$p2_tokens" "$p1_exectime" "$p2_exectime"

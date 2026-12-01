@@ -27,7 +27,7 @@ else
     p1_star="⬜"
 fi
 
-printf -- "- **Part 1**: 🪙 %s 🕐 %s\n" "$p1_tokens" "$p1_exectime"
+printf -- "- **Part 1**: 🪙 %s | 🕐 %s\n" "$p1_tokens" "$p1_exectime"
 
 if test -f "$p2_ok"; then
     p2_exectime=$(time (lua "$file2" < "$input") 2>&1 1>/dev/null)
@@ -39,7 +39,7 @@ else
     p2_star="⬜"
 fi
 
-printf -- "- **Part 2**: 🪙 %s 🕐 %s" "$p2_tokens" "$p2_exectime"
+printf -- "- **Part 2**: 🪙 %s | 🕐 %s" "$p2_tokens" "$p2_exectime"
 
 echo
 echo

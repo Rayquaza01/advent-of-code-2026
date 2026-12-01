@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+
+export TIMEFORMAT="%lR"
+
+if test -z "$1"; then
+    echo "No number specified!"
+    exit
+fi
+
+NUMBER=$(printf "%02d" "$1")
+
+file1="day$NUMBER/main1.lua"
+file2="day$NUMBER/main2.lua"
+input="day$NUMBER/input"
+p1_ok="day$NUMBER/p1_ok"
+p2_ok="day$NUMBER/p2_ok"
+
+# part 1
+
+if test -f "$p1_ok"; then
+    p1_exectime=$(time (lua "$file1" < "$input") 2>&1 1>/dev/null)
+    p1_tokens=$(shrinko8 --count "$file1" | head -n 1 | cut -d" " -f2)
+    p1_star="⭐"
+else
+    p1_exectime="-"
+    p1_tokens="-"
+    p1_star="⬜"
+fi
+
+printf -- "- **Part 1**: 🪙 %s 🕐 %s\n" "$p1_tokens" "$p1_exectime"
+
+if test -f "$p2_ok"; then
+    p2_exectime=$(time (lua "$file2" < "$input") 2>&1 1>/dev/null)
+    p2_tokens=$(shrinko8 --count "$file2" | head -n 1 | cut -d" " -f2)
+    p2_star="⭐"
+else
+    p2_exectime="-"
+    p2_tokens="-"
+    p2_star="⬜"
+fi
+
+printf -- "- **Part 2**: 🪙 %s 🕐 %s" "$p2_tokens" "$p2_exectime"
+
+echo
+echo
+
+printf "| %d  %s%s | %s | %s | %s | %s |\n" "$1" "$p1_star" "$p2_star" "$p1_tokens" "$p1_exectime" "$p2_tokens" "$p2_exectime"

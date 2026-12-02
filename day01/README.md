@@ -8,5 +8,5 @@ Day 1 was simple enough, as it usually is. Find the frequencies of each item, so
 
 Part 2 is the same as part 1, but the list needs to be in ascending order instead of descending. I actually solved part 2 before part 1! When I went to write the comparision function for sorting the list, I wrote `a[2] < b[2]`. This, of course, puts the list in *ascending* order. Part 1 needs *descending* order, so I flipped the `<` to a `>`. That one comparision operator is the only difference between the solutions.
 
-- **Part 1**: 🪙 110 | 🕐 0m0.357s
-- **Part 2**: 🪙 110 | 🕐 0m0.332s
+- **Part 1**: 🪙 110 | 🕐 0m0.012s
+- **Part 2**: 🪙 110 | 🕐 0m0.011s

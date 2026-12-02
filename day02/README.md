@@ -8,5 +8,5 @@ Part 2, initially I thought maybe we could just sort the input? But no. While al
 
 What I ended up doing was making a frequency table (just like day 1!) of each of the letters in the input (as well as a total count). While there are still instructions left, we try and find a target that would give a distance of 6. Since `distance=target-current`, we know `target=distance+current`, *subtracting* 6 if the target is > 6. We check to frequency table to see if the target has any left, and if it does, we subtract 1 from the frequency table to mark it off and move on. If there aren't any left for the target, we try a distance of 5, 4, etc. until we find one that works.
 
-- **Part 1**: 🪙 72  | 🕐 0m0.378s
-- **Part 2**: 🪙 150 | 🕐 0m0.494s
+- **Part 1**: 🪙 72 | 🕐 0m0.010s
+- **Part 2**: 🪙 150 | 🕐 0m0.009s

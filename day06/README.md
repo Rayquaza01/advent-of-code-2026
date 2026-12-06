@@ -5,4 +5,4 @@ Putting the nodes on the grid seems fiddly, so I don't want to do that. I recogn
 Part 2 says "haha, nice try, make the grid". And to that I say, "no". (Okay, I did try a little bit, but it *is* fiddly, and I don't really want to spend more time on it.)
 
 - **Part 1** - 🪙 298 (409) 🕐 5m37.760s
-- **Part 1** - 🪙 DNF 🕐 DNF
+- **Part 2** - 🪙 DNF 🕐 DNF

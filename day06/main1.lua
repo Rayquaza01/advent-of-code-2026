@@ -1,4 +1,3 @@
-sum = require("lib.array.sum")
 bsearch = require("lib.binarysearch")
 bset_add = require("lib.array.bset_add")
 

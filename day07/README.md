@@ -4,5 +4,7 @@ Part 2, we need to resolve the point X. However, there is no rule for X... We ne
 
 This kinda reminded me of [last year's day 11](https://github.com/Rayquaza01/advent-of-code-2025/tree/main/day11), with how the input changes complexity based on the starting point.
 
+(Alright, I let it run for 4 hours. Time to give up.)
+
 - **Part 1**: 🪙 215 | 🕐 0m0.013s
-- **Part 2**: 🪙 ? | 🕐 ?
+- **Part 2**: 🪙 DNF | 🕐 DNF
